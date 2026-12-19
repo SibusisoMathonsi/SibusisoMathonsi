@@ -1,72 +1,70 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0369A1&height=180&section=header&text=Sibusiso%20Mathonsi&fontSize=42&fontColor=F8FAFC&fontAlignY=35&animation=fadeIn" width="100%" alt="Animated navy and blue banner with Sibusiso Mathonsi's name" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:512BD4&height=180&section=header&text=Sibusiso%20Mathonsi&fontSize=42&fontColor=F8FAFC&fontAlignY=35&animation=fadeIn" width="100%" alt="Animated dark slate and .NET purple waving banner with Sibusiso Mathonsi's name" />
 </p>
 
 <h1 align="center">👋 Hi, I'm Sibusiso Mathonsi</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=0284C7&center=true&vCenter=true&width=720&height=55&lines=Aspiring+Data+%26+Business+Analyst;Python+%7C+SQL+%7C+MySQL+%7C+Excel;Turning+data+into+clear%2C+useful+insights" alt="Animated text: aspiring Data and Business Analyst, Python, SQL, MySQL, Excel, turning data into insights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=8B5CF6&center=true&vCenter=true&width=720&height=55&lines=Aspiring+C%23+%26+.NET+Developer;From+Console+Apps+to+Production+APIs;Fundamentals+First+%7C+Build%2C+Test%2C+Ship" alt="Animated text: Aspiring C# and .NET Developer, from console apps to production APIs, fundamentals first" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 </p>
 
 ---
 
 ## 🧭 About me
 
-I’m an **ICT student at Sol Plaatje University** in South Africa, building a career in **data analytics and business analysis**. I enjoy taking a dataset from preparation and validation through analysis, then communicating the results with clear visualizations and reports.
+I'm an **ICT student at Sol Plaatje University** in South Africa, focused on becoming a capable, production-ready **C# and .NET developer**. I'm building step by step—from clean console applications to database-backed APIs, automated testing, and deployed backend software.
 
-My work combines Python, SQL/MySQL, Excel and Power BI. I value reproducible workflows, transparent data sources and conclusions that are grounded in the data.
+Alongside C# and .NET, I bring a foundation in **SQL, data modeling, and analytical problem-solving** (MySQL, Python, Excel, Power BI) that helps me design clear data structures and document my work carefully.
 
-## 🗂️ Featured project
+> **Learning principle:** understand a concept → use it in a project → test it → document it → improve it.
 
-### 🌍 [South African Food Security Analysis & Visualization](https://github.com/SibusisoMathonsi/NDTA63)
+## 🎯 C# & .NET Roadmap
 
-A collaborative course project using World Bank food-security data to examine severe food insecurity trends and the distribution of food-security phases in South Africa. The repository includes a reproducible Python pipeline, numerical analysis, MySQL integration, an Excel workbook, visualizations and project documentation.
+I'm tracking my full progression publicly in **[CS-Learning-Journey](https://github.com/SibusisoMathonsi/CS-Learning-Journey)**—moving forward only when I can build and explain each stage.
 
-**Selected findings reported by the project**
+| Phase | Focus | Status |
+| --- | --- | --- |
+| **Now · Stages 0–1** | Tooling, Git, console apps, loops, collections, validation & file I/O | Active — built [`Expense-tracker`](https://github.com/SibusisoMathonsi/CS-Learning-Journey/tree/main/Expense-tracker) |
+| **Next · Stages 2–4** | OOP & clean design, LINQ, JSON, `async`/`await`, SQL & Entity Framework Core | Planned |
+| **Target · Stages 5–6** | ASP.NET Core REST APIs, OpenAPI, unit/integration testing & GitHub Actions CI | Planned |
+| **Flagship · Stages 7–9** | **Service Desk & Work Order Platform** — roles, audit history, background work, Docker & deployment | End goal |
 
-| Measure | Result |
-| --- | ---: |
-| Severe food insecurity prevalence, 2018 → 2023 | 6.9% → 8.5% |
-| Relative increase over the period | 23.19% |
-| IPC Phase 3+ population, October 2020 | 9,335,159 people (16.0% of the classified population) |
+## 🗂️ Featured projects
 
-*These figures describe two complementary datasets and different periods: a 2018–2023 prevalence series and an October 2020 IPC snapshot. See the project documentation for definitions, sources and caveats.*
+### ⚙️ [CS-Learning-Journey](https://github.com/SibusisoMathonsi/CS-Learning-Journey) *(Active)*
 
-**My contributions:** project coordination, data integration, database schema and overall pipeline architecture.
+My public C# and .NET developer roadmap and project log.
 
-**Explore the project**
+- **[Expense-tracker](https://github.com/SibusisoMathonsi/CS-Learning-Journey/tree/main/Expense-tracker):** Console application practicing class separation, interactive loops, `decimal.TryParse` input validation, and flat-file persistence (`dbFile.txt`).
+- **Roadmap target:** Evolve from console prototypes into a tested, deployed **Service Desk & Work Order Platform** built as a modular monolith with ASP.NET Core, EF Core, role-based authorization, and CI/CD.
 
-- [Project overview and methods](https://github.com/SibusisoMathonsi/NDTA63#-project-overview)
-- [Data sources and provenance](https://github.com/SibusisoMathonsi/NDTA63/blob/main/DATA_SOURCES_AND_PROVENANCE.md)
-- [Python analysis and pipeline](https://github.com/SibusisoMathonsi/NDTA63/tree/main/Python%20or%20Excel%20Data%20Analysis)
-- [Database integration](https://github.com/SibusisoMathonsi/NDTA63/tree/main/Database%20Integration)
-- [Visualizations](https://github.com/SibusisoMathonsi/NDTA63/tree/main/Visualisation)
-- [Reports and demonstration](https://github.com/SibusisoMathonsi/NDTA63/tree/main/Report%20%26%20Demo)
+### 🌍 [South African Food Security Analysis & Visualization](https://github.com/SibusisoMathonsi/NDTA63) *(Data & SQL foundation)*
 
-## 🛠️ Toolkit
+Collaborative project using World Bank food-security data to analyze severe food insecurity trends (2018–2023) and IPC Phase 3+ distribution (October 2020) in South Africa. Includes a reproducible Python pipeline, MySQL integration, Excel reporting, visualizations, and documentation.
 
-- **Analysis:** Python, Pandas, NumPy, Jupyter Notebook
-- **Databases:** SQL, MySQL
-- **Reporting and BI:** Excel, Power BI, data visualization
-- **Workflow:** data cleaning, validation, ETL, documentation, Git and GitHub
+**My contributions:** project coordination, data integration, database schema, and overall pipeline architecture.
 
-## 🎓 Learning
+- [Project overview](https://github.com/SibusisoMathonsi/NDTA63#-project-overview) · [Database integration](https://github.com/SibusisoMathonsi/NDTA63/tree/main/Database%20Integration) · [Python pipeline](https://github.com/SibusisoMathonsi/NDTA63/tree/main/Python%20or%20Excel%20Data%20Analysis) · [Reports & demo](https://github.com/SibusisoMathonsi/NDTA63/tree/main/Report%20%26%20Demo)
 
-- Cisco Data Analytics Essentials
-- IBM SkillsBuild — currently learning
+## 🛠️ Toolkit & learning path
 
-## 🎯 Career interests
+- **Currently practicing:** C#, .NET, console I/O, validation, file persistence, Git & GitHub
+- **Working toward:** OOP, LINQ, `async`/`await`, Entity Framework Core, ASP.NET Core Web APIs, automated testing, GitHub Actions CI, Docker
+- **Existing foundation:** SQL, MySQL, Python (Pandas, NumPy), Excel, Power BI, ETL, and technical documentation
+- **Courses:** Cisco Data Analytics Essentials · IBM SkillsBuild (in progress)
 
-I’m interested in **entry-level Data Analyst and Business Analyst opportunities**, and in collaborative projects where careful analysis can support better decisions.
+## 🚀 Career goals
+
+I'm working toward **junior C# / .NET developer and backend software engineering roles**, internships, and collaborative projects where I can build reliable, well-tested software—while putting my SQL and data background to good use.
 
 ---
 
-<p align="center"><i>📊 Curious about the story behind the data. Committed to making the findings clear.</i></p>
+<p align="center"><i>Learn deliberately. Build consistently. Ship with confidence.</i></p>

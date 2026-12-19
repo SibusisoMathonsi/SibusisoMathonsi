@@ -20,7 +20,7 @@
 
 ## 🧭 About me
 
-I'm an **ICT student at Sol Plaatje University** in South Africa, focused on becoming a capable, production-ready **C# and .NET developer**. I'm building step by step—from clean console applications to database-backed APIs, automated testing, and deployed backend software.
+I completed my **Diploma in ICT in Application Development (2024–2026) at Sol Plaatje University** in South Africa, and I'm focused on becoming a capable, production-ready **C# and .NET developer**. I'm building step by step—from clean console applications to database-backed APIs, automated testing, and deployed backend software.
 
 Alongside C# and .NET, I bring a foundation in **SQL, data modeling, and analytical problem-solving** (MySQL, Python, Excel, Power BI) that helps me design clear data structures and document my work carefully.
 

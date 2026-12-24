@@ -1,172 +1,369 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:111827,45:312E81,100:6D28D9&text=SIBUSISO%20MATHONSI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=ICT%20GRADUATE%20%7C%20IT%20%26%20TECHNOLOGY&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Sibusiso Mathonsi — ICT Graduate" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:090E1A,35:172554,70:4C1D95,100:7C3AED&text=SIBUSISO%20MATHONSI&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=ICT%20GRADUATE%20%7C%20IT%20SUPPORT%20%7C%20SYSTEMS%20%7C%20TECHNOLOGY&descAlignY=58&descSize=15&animation=fadeIn" width="100%" alt="Animated purple and navy banner introducing Sibusiso Mathonsi"/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/agent-sibusiso-mathonsi-a45422266"><img src="https://img.shields.io/badge/LET'S%20CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/SibusisoMathonsi"><img src="https://img.shields.io/badge/EXPLORE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/agent-sibusiso-mathonsi-a45422266"><img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/SibusisoMathonsi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub repositories"/></a>
+<a href="mailto:agentmathonsi32@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email"/></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=700&color=A78BFA&center=true&vCenter=true&width=760&height=55&lines=IT+SUPPORT+%7C+SYSTEMS+%7C+NETWORKING;APPLICATION+DEVELOPMENT+%7C+DATA;CURIOUS+MIND.+PRACTICAL+BUILDER.+LIFELONG+LEARNER." alt="IT Support, Systems, Networking, Application Development and Data" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2400&pause=650&color=C4B5FD&center=true&vCenter=true&width=850&height=60&lines=IT+SUPPORT+%7C+SERVICE+DESK+%7C+SYSTEMS;NETWORKING+%7C+APPLICATION+SUPPORT;SOFTWARE+DEVELOPMENT+%7C+DATA+%26+DATABASES;LEARN.+TROUBLESHOOT.+BUILD.+IMPROVE." alt="Animated career interests: IT support, service desk, systems, networking, application support, software and data"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=SibusisoMathonsi&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS" alt="Profile view counter"/>
 
 </div>
 
 ---
 
-## 🧑‍💻 WHO I AM
+## 👋 HELLO, I'M SIBUSISO
 
-I'm an **ICT graduate** with a Diploma in Information and Communication Technology (Applications Development) from **Sol Plaatje University** — **396/396 credits completed**.
+**I like figuring out how technology works — and what to do when it doesn't.**
 
-I enjoy understanding how technology works, solving technical problems, and building solutions that make work easier. My studies and projects have given me a broad foundation across IT support, computer systems, networking, application development, databases, and data analytics.
+I'm an ICT graduate with a **Diploma in Information and Communication Technology (Applications Development)** from **Sol Plaatje University**, having completed **396 out of 396 credits**.
 
-I'm currently focused on turning that foundation into practical workplace skills through hands-on projects, continuous learning, and technical problem-solving.
+My background combines application development with foundations in IT support, operating systems, networking, databases and data analytics. I enjoy troubleshooting problems, learning how systems connect, understanding data, and turning requirements into working solutions.
 
-> **My mindset:** Understand the problem. Learn the technology. Find the solution. Test it. Document it.
-
-## ⚡ MY IT TOOLBOX
+I'm now looking to bring that foundation into a professional environment, contribute to a technical team, and keep growing through real-world experience.
 
 <div align="center">
 
-| 🖥️ IT SUPPORT & SYSTEMS | 🌐 NETWORKING |
-|:---:|:---:|
-| Windows · Hardware & software troubleshooting · Workstation maintenance · Software configuration · Technical documentation | TCP/IP · IPv4/IPv6 fundamentals · DNS · DHCP · Subnetting fundamentals · Cisco Packet Tracer |
-
-| 💻 DEVELOPMENT | 📊 DATA & DATABASES |
-|:---:|:---:|
-| C# · .NET · Python · Git · GitHub · Debugging · OOP fundamentals | SQL · MySQL · Pandas · NumPy · Excel · Power BI · Data preparation |
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=windows,cs,dotnet,python,mysql,git,github,vscode&theme=dark" alt="Technology icons: Windows, C sharp, .NET, Python, MySQL, Git, GitHub and VS Code"/>
+| 🎓 QUALIFICATION | 🧩 TECHNICAL INTERESTS | 🎯 CAREER DIRECTION |
+|:---:|:---:|:---:|
+| Diploma in ICT | IT Support & Systems | IT Graduate / Internship |
+| 396 / 396 credits | Networking & Applications | Junior Technical Roles |
 
 </div>
 
-<details>
-<summary><b>🔍 A little more about my technical focus</b></summary>
-<br/>
+> **My approach:** Understand the issue → investigate the cause → apply a solution → test the result → document what happened.
 
-- **IT Support:** Diagnosing common hardware/software issues, configuring applications, maintaining Windows workstations, and documenting technical work.
-- **Systems:** Building knowledge of operating systems, Windows Server concepts, system administration, and user support.
-- **Networking:** Understanding addressing, subnetting, network services, and connectivity troubleshooting.
-- **Development:** Practising C# and Python, object-oriented programming, application logic, and debugging.
-- **Data:** Working with relational databases, SQL, data integration, analysis, and visualization.
-
-</details>
-
-## 🚀 PROJECTS THAT SHOW WHAT I CAN DO
+## 🧭 WHAT I BRING TO A TECHNICAL TEAM
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ C# Learning Journey
+### 🖥️ IT SUPPORT & SERVICE DESK
 
-<a href="https://github.com/SibusisoMathonsi/CS-Learning-Journey">
-<img src="https://img.shields.io/badge/OPEN%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open C sharp Learning Journey"/>
-</a>
-
-A hands-on repository documenting my growth in C# and .NET through practical exercises and small applications.
-
-**Featured build: Expense Tracker**
-
-- Console-based expense management
-- Class separation and application structure
-- Input validation with `decimal.TryParse`
-- Interactive loops and collections
-- Flat-file data persistence
-
-**Next milestone:** Database-backed applications and a Service Desk & Work Order Platform.
+- Hardware and software troubleshooting fundamentals
+- Windows workstation maintenance
+- Software installation and configuration
+- Basic user and desktop support concepts
+- Issue investigation and problem-solving
+- Technical documentation and clear communication
+- Understanding of support processes and procedures
 
 </td>
 <td width="50%" valign="top">
 
+### 🌐 NETWORKING & CONNECTIVITY
+
+- TCP/IP fundamentals
+- IPv4 and IPv6 addressing concepts
+- Subnetting fundamentals
+- DNS and DHCP concepts
+- Ethernet and Wi-Fi fundamentals
+- Connectivity troubleshooting
+- Network diagnostic commands:
+  `ping`, `tracert`, `ipconfig`, `netstat`, `nslookup`
+- Cisco Packet Tracer
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ SYSTEMS & APPLICATIONS
+
+- Windows operating system concepts
+- Windows Server and system administration foundations
+- Application configuration and testing
+- Software installation and troubleshooting
+- Local development environment setup
+- Runtime, compatibility and configuration issue investigation
+- User guides, technical specifications and project documentation
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 DEVELOPMENT, DATA & DATABASES
+
+- C# and .NET development practice
+- Python programming and data analysis
+- SQL and MySQL database fundamentals
+- Relational data modelling
+- Data preparation and integration
+- Excel and Power BI foundations
+- Git and GitHub
+- Object-oriented programming fundamentals
+
+</td>
+</tr>
+</table>
+
+## 🧰 TECHNOLOGY STACK
+
+<div align="center">
+
+**Operating Systems & Support**
+
+<img src="https://skillicons.dev/icons?i=windows,linux&theme=dark" alt="Windows and Linux icons"/>
+
+**Programming & Development**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,git,github,vscode&theme=dark" alt="C sharp, .NET, Python, Git, GitHub and VS Code icons"/>
+
+**Databases & Data**
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL and SQLite icons"/>
+
+</div>
+
+<details>
+<summary><b>📌 How I classify my skills (click to expand)</b></summary>
+
+<br/>
+
+I believe in being accurate about what I know. I distinguish between foundations I have studied or applied, tools I have used in projects, and technologies I am currently learning.
+
+| Area | Current level / context |
+|---|---|
+| IT support & troubleshooting | Academic foundation and practical problem-solving experience |
+| Windows & operating systems | Studied and practised in ICT coursework |
+| Networking | Fundamentals including addressing, services and diagnostics |
+| Cisco Packet Tracer | Academic/practical networking tool |
+| C# & .NET | Active hands-on learning and project practice |
+| Python | Used in data analysis project work |
+| SQL & MySQL | Academic project and database integration experience |
+| Excel & Power BI | Data analysis and reporting foundation |
+| Git & GitHub | Used to manage and publish learning/projects |
+
+</details>
+
+---
+
+## 🚀 PROJECTS — LEARNING BY BUILDING
+
+I don't want my GitHub to be a list of technologies. I want it to show how I approach a problem, what I built, what I contributed, and what I learned.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PROJECT%2001-C%23%20%7C%20.NET-6D28D9?style=for-the-badge&logo=dotnet&logoColor=white" alt="C sharp and .NET project"/>
+
+### ⚙️ C# Learning Journey & Expense Tracker
+
+<a href="https://github.com/SibusisoMathonsi/CS-Learning-Journey"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View C sharp learning journey repository"/></a>
+
+A public learning repository documenting my progression in C# and .NET through practical exercises and applications.
+
+**Featured application: Expense Tracker**
+
+The project gives me practical experience with:
+
+- Separating application logic into classes
+- Building interactive console menus and loops
+- Validating numeric input with `decimal.TryParse`
+- Working with collections and application data
+- Saving information using flat-file persistence (`dbFile.txt`)
+- Organising code into a maintainable structure
+
+**What I'm learning:** Writing code that is easier to understand, test, maintain and extend.
+
+**Next direction:** Database persistence, stronger OOP design, and eventually a Service Desk & Work Order application.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PROJECT%2002-PYTHON%20%7C%20SQL-0F766E?style=for-the-badge&logo=python&logoColor=white" alt="Python and SQL data project"/>
+
 ### 🌍 South African Food Security Analysis
 
-<a href="https://github.com/SibusisoMathonsi/NDTA63">
-<img src="https://img.shields.io/badge/OPEN%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open Food Security Analysis"/>
-</a>
+<a href="https://github.com/SibusisoMathonsi/NDTA63"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="View food security analysis repository"/></a>
 
-A collaborative data project exploring food-security trends in South Africa using World Bank data.
+A collaborative data project investigating food-security indicators in South Africa using World Bank data and related reporting.
 
-**My contributions**
+**Project work included:**
+
+- Exploring severe food insecurity trends from 2018–2023
+- Working with IPC Phase 3+ data for October 2020
+- Integrating datasets and preparing data for analysis
+- Designing database structures
+- Building a Python analysis workflow
+- Producing Excel reporting, visualisations and documentation
+
+**My contributions:**
 
 - Project coordination
 - Data integration
 - Database schema
 - Data pipeline architecture
 
-**Tools used**
+**Tools:** Python · MySQL · Excel · Data visualisation
 
-Python · MySQL · Excel · Data visualization
-
-<a href="https://github.com/SibusisoMathonsi/NDTA63#-project-overview">Project overview</a> · <a href="https://github.com/SibusisoMathonsi/NDTA63/tree/main/Database%20Integration">Database</a> · <a href="https://github.com/SibusisoMathonsi/NDTA63/tree/main/Python%20or%20Excel%20Data%20Analysis">Python pipeline</a>
+<a href="https://github.com/SibusisoMathonsi/NDTA63#-project-overview">Project overview</a> · <a href="https://github.com/SibusisoMathonsi/NDTA63/tree/main/Database%20Integration">Database integration</a> · <a href="https://github.com/SibusisoMathonsi/NDTA63/tree/main/Python%20or%20Excel%20Data%20Analysis">Analysis workflow</a> · <a href="https://github.com/SibusisoMathonsi/NDTA63/tree/main/Report%20%26%20Demo">Reports & demo</a>
 
 </td>
 </tr>
 </table>
 
-## 🧭 WHAT I'M WORKING TOWARDS
+### 🔭 THE KIND OF PROJECTS I WANT TO BUILD NEXT
 
-I want to grow into a versatile IT professional. These are the areas I'm actively exploring and the roles I'm interested in:
+<details>
+<summary><b>🛠️ Service Desk & Work Order Management System</b> — planned development project</summary>
+
+A practical application inspired by real IT support environments. The goal is to model how technical issues are recorded, assigned, tracked and resolved.
+
+Potential learning scope:
+
+- User accounts and role-based access
+- Ticket creation, categories and priorities
+- Assignment and status tracking
+- Work order history and audit records
+- SQL database integration
+- ASP.NET Core API
+- Validation, testing and documentation
+
+*This is a future learning target, not a completed project.*
+
+</details>
+
+<details>
+<summary><b>🌐 Networking & Systems Practice Lab</b> — ongoing learning direction</summary>
+
+A documented practice environment for strengthening networking and systems knowledge.
+
+Potential learning scope:
+
+- IP addressing and subnetting exercises
+- DNS and DHCP concepts
+- Connectivity testing and command-line diagnostics
+- Windows workstation configuration
+- Troubleshooting notes and repeatable procedures
+
+*I plan to publish practical exercises and evidence as I complete them.*
+
+</details>
+
+---
+
+## 🧠 MY LEARNING ROADMAP
+
+I believe in building a strong foundation and then applying it. Here's how I'm developing my technical capability.
+
+| Focus | Building confidence in | Direction |
+|---|---|---|
+| IT Support | Troubleshooting, desktop support, documentation | Practical support workflows |
+| Systems | Windows environments, operating system concepts | System administration |
+| Networking | TCP/IP, DNS, DHCP, subnetting | Network diagnostics and support |
+| Application Support | Configuration, testing, issue investigation | Supporting business applications |
+| Development | C#, OOP, .NET, Python | Database-backed applications |
+| Data & Databases | SQL, MySQL, data preparation | Reporting and data-driven solutions |
+
+### 📚 CURRENT LEARNING CHECKLIST
+
+- [ ] Improve hardware and software troubleshooting practice
+- [ ] Strengthen Windows workstation and Windows Server knowledge
+- [ ] Practise subnetting and network diagnostic commands
+- [ ] Deepen understanding of DNS, DHCP and TCP/IP
+- [ ] Continue C# and object-oriented programming projects
+- [ ] Practise SQL queries, joins and relational database design
+- [ ] Progress into ASP.NET Core and Entity Framework Core
+- [ ] Build, test and document a complete technical project
+
+---
+
+## 🎓 EDUCATION & CERTIFICATIONS
+
+<details open>
+<summary><b>🎓 Diploma in Information and Communication Technology (Applications Development)</b></summary>
+
+**Sol Plaatje University** · 2024–2026  
+**Academic completion:** 396 / 396 credits · NQF Level 6
+
+Selected academic results:
+
+| Module | Result |
+|---|---:|
+| Programming I | 84% |
+| Project | 82% |
+| Mobile App Development | 82% |
+| Communication Networks Foundations | 78% |
+| Technopreneurship | 75% |
+
+</details>
+
+### 🏅 Cisco
+
+<a href="https://www.credly.com/"><img src="https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Introduction to Cybersecurity"/></a>
+
+<a href="https://www.credly.com/"><img src="https://img.shields.io/badge/Cisco-Networking%20Basics-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Networking Basics"/></a>
+
+<a href="https://www.credly.com/"><img src="https://img.shields.io/badge/Cisco-Data%20Analytics%20Essentials-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Data Analytics Essentials"/></a>
+
+---
+
+## 📈 GITHUB IN NUMBERS
 
 <div align="center">
 
-| CAREER AREA | WHAT I'M BUILDING TOWARDS |
-|:---|:---|
-| 🖥️ IT Support / Service Desk | Troubleshooting, user support, incident handling |
-| 🛠️ Systems Administration | Windows environments, server and account management |
-| 🌐 Network Support | Network configuration, diagnostics, connectivity |
-| 🔧 Application Support | Software configuration, testing, issue investigation |
-| 💻 Software Development | C#, .NET, backend applications |
-| 📈 Data & Databases | SQL, MySQL, Python, reporting and analysis |
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=SibusisoMathonsi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=E5E7EB&rank_icon=github" alt="GitHub statistics"/>
+
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SibusisoMathonsi&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=E5E7EB" alt="Most used languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SibusisoMathonsi&hide_border=true&background=0D1117&ring=A78BFA&fire=F59E0B&currStreakLabel=C4B5FD&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=SibusisoMathonsi&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies"/>
 
 </div>
 
-**Current learning queue**
+---
 
-- [ ] Strengthen Windows and IT support troubleshooting
-- [ ] Practise networking and subnetting
-- [ ] Deepen C# and object-oriented programming
-- [ ] Build database-backed applications with SQL
-- [ ] Progress into ASP.NET Core and API development
-- [ ] Develop more practical projects and document the process
+## 🎯 WHAT OPPORTUNITIES AM I LOOKING FOR?
 
-## 🎓 EDUCATION & CERTIFICATION
-
-**Diploma in Information and Communication Technology (Applications Development)**  
-Sol Plaatje University · 2024–2026  
-**396 of 396 credits completed**
-
-**Cisco — Data Analytics Essentials**
-
-## 📊 GITHUB ACTIVITY
+I'm open to opportunities where I can contribute, learn from experienced professionals, and grow into a dependable member of a technical team.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SibusisoMathonsi&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SibusisoMathonsi&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used programming languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SibusisoMathonsi&hide_border=true&background=0D1117&ring=A78BFA&fire=F59E0B&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+| ROLE TYPE | AREAS OF INTEREST |
+|:---:|:---|
+| 🖥️ **IT Support / Service Desk** | Technical support, desktop support, user assistance |
+| 🛠️ **Junior Systems Support** | Windows environments, workstation and systems support |
+| 🌐 **Junior Network Support** | Connectivity, network troubleshooting, infrastructure support |
+| 🔧 **Application Support** | Application configuration, testing and issue investigation |
+| 💻 **Junior Software Development** | C#, .NET, Python and application development |
+| 📊 **Data / Database Opportunities** | SQL, MySQL, data preparation and reporting |
+| 🎓 **Graduate Programmes & Internships** | Entry-level ICT and technology opportunities |
 
 </div>
+
+**I'm geographically flexible** and open to suitable opportunities without restricting my search to a particular city or province.
+
+---
 
 ## 🤝 LET'S CONNECT
 
-I'm open to connecting with recruiters, IT professionals, developers, and people working on interesting technology projects.
-
-**Interested in:** IT Graduate Programmes · IT Internships · IT Support · Service Desk · Desktop Support · Junior Systems / Network Support · Application Support · Junior Development.
+If you're a recruiter, IT professional, developer, mentor, or someone working on an interesting technology project, I'd be glad to connect.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/agent-sibusiso-mathonsi-a45422266"><img src="https://img.shields.io/badge/LinkedIn-Agent%20Sibusiso%20Mathonsi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Sibusiso on LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/agent-sibusiso-mathonsi-a45422266"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="mailto:agentmathonsi32@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/></a>
+<a href="https://github.com/SibusisoMathonsi?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-SEE%20MY%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
 
 <br/><br/>
 
-*Building skills. Solving problems. Making technology work.*
+**Interested in collaborating, sharing knowledge, or discussing entry-level ICT opportunities? Let's talk.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:111827&height=100&section=footer" width="100%" alt="Purple and dark footer banner"/>
+<br/>
+
+*Curious by nature. Technical by passion. Always learning.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:7C3AED,55:312E81,100:090E1A&section=footer" width="100%" alt="Purple animated footer banner"/>
 
 </div>
